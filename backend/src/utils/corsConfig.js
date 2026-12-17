@@ -6,9 +6,8 @@ const normalizeOrigins = (value) =>
 
 const defaultOrigins = ['http://localhost:3000', 'http://localhost:5000'];
 const staticProductionOrigins = [
-  'https://talaloanxtra.vercel.app',
-  'https://www.talaloanxtra.vercel.app',
-  'https://mkopoextra.onrender.com',
+  'https://talaextra-nu.vercel.app',
+  'https://tala-2da3.onrender.com',
 ];
 const allowedOrigins = [
   ...defaultOrigins,

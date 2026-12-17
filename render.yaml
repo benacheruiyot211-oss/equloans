@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: lendhub-backend
+    name: tala-2da3
     env: node
     plan: free
     buildCommand: cd backend && npm install
@@ -13,25 +13,34 @@ services:
       - key: PAYMENT_PROVIDER
         value: daraja
       - key: JWT_SECRET
-        value: xvzs6TGf7xKo3qZIHSGXz0cRYeI4G37c2uGosSsFufueiVnQtnUcZ2IBXBfmS3WR
+        sync: false
       - key: ALLOWED_ORIGINS
-        value: https://lendhub.vercel.app,https://www.lendhub.vercel.app
+        value: https://talaextra-nu.vercel.app
       - key: FRONTEND_URL
-        value: https://lendhub.vercel.app
+        value: https://talaextra-nu.vercel.app
+      - key: ALLOWED_BASE_DOMAIN
+        value: talaextra-nu.vercel.app
       - key: APP_PUBLIC_URL
-        value: https://api.lendhub.render.com
-      # ADD THESE IN RENDER DASHBOARD (DO NOT COMMIT SECRETS):
-      # - key: MONGODB_URI
-      #   value: your_mongodb_connection_string
-      # - key: DARAJA_CONSUMER_KEY
-      #   value: your_daraja_consumer_key
-      # - key: DARAJA_CONSUMER_SECRET
-      #   value: your_daraja_consumer_secret
-      # - key: DARAJA_BUSINESS_SHORTCODE
-      #   value: 5416814
-      # - key: DARAJA_CALLBACK_URL
-      #   value: https://api.lendhub.render.com/api/payments/callback
-      # - key: VAPID_PUBLIC_KEY
-      #   value: your_vapid_public_key
-      # - key: VAPID_PRIVATE_KEY
-      #   value: your_vapid_private_key
+        value: https://tala-2da3.onrender.com
+      - key: MONGODB_URI
+        sync: false
+      - key: DARAJA_CONSUMER_KEY
+        sync: false
+      - key: DARAJA_CONSUMER_SECRET
+        sync: false
+      - key: DARAJA_BUSINESS_SHORTCODE
+        value: 4347195
+      - key: DARAJA_PARTYB_SHORTCODE
+        value: 4274218
+      - key: DARAJA_PASSKEY
+        sync: false
+      - key: DARAJA_CALLBACK_URL
+        value: https://tala-2da3.onrender.com/api/payments/callback
+      - key: DARAJA_ENVIRONMENT
+        value: production
+      - key: VAPID_PUBLIC_KEY
+        sync: false
+      - key: VAPID_PRIVATE_KEY
+        sync: false
+      - key: VAPID_SUBJECT
+        sync: false
