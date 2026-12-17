@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: tala-2da3
+    name: equitloans
     env: node
     plan: free
     buildCommand: cd backend && npm install
@@ -15,13 +15,13 @@ services:
       - key: JWT_SECRET
         sync: false
       - key: ALLOWED_ORIGINS
-        value: https://talaextra-nu.vercel.app
+        value: https://equityloanservices.onrender.com
       - key: FRONTEND_URL
-        value: https://talaextra-nu.vercel.app
+        value: https://equityloanservices.onrender.com
       - key: ALLOWED_BASE_DOMAIN
-        value: talaextra-nu.vercel.app
+        value: equityloanservices.onrender.com
       - key: APP_PUBLIC_URL
-        value: https://tala-2da3.onrender.com
+        value: https://equityloanservices.onrender.com
       - key: MONGODB_URI
         sync: false
       - key: DARAJA_CONSUMER_KEY
@@ -35,7 +35,7 @@ services:
       - key: DARAJA_PASSKEY
         sync: false
       - key: DARAJA_CALLBACK_URL
-        value: https://tala-2da3.onrender.com/api/payments/callback
+        value: https://equitloans.onrender.com/api/payments/callback
       - key: DARAJA_ENVIRONMENT
         value: production
       - key: VAPID_PUBLIC_KEY
